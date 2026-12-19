@@ -83,13 +83,13 @@ npm test
 npm run build
 ```
 
-Open your browser at: **https://rumanbera556.github.io/Smart-PG-Electricity-Management-Bill-Prediction-System/**
+Open your browser at: **http://localhost:3000**
 
 ### Deploy to GitHub Pages
 
 The GitHub Actions workflow builds and deploys the site whenever changes are pushed to `main`. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**. After the first successful workflow run, the site is available at:
 
-**https://rumanbera556.github.io/Smart-PG-Electricity-Management-Bill-Prediction-System/**
+**https://github.com/shuvankar1908/smart-pg**
 
 The application uses browser-local demo data; each visitor has separate data in their browser.
 

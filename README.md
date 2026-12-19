@@ -83,7 +83,7 @@ npm test
 npm run build
 ```
 
-Open your browser at: **`http://localhost:3000`**
+Open your browser at: **https://rumanbera556.github.io/Smart-PG-Electricity-Management-Bill-Prediction-System/**
 
 ### Deploy to GitHub Pages
 
